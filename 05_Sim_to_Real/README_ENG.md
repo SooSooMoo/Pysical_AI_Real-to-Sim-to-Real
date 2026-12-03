@@ -17,7 +17,7 @@ We recreated the SO-101, box, bowl, and work camera in Isaac Sim and Isaac Lab o
 | Simulation teacher | Starting from frame 137, the teacher opened the jaws, raised the hand for clearance, shifted laterally, lowered, closed, and lifted. The box rose about 11.1 mm above its initial position and was held for one second. This single successful demonstration yielded 528 consecutive frames. |
 | balanced20 | We fine-tuned this candidate using the teacher data and executed 21 chunks on hardware, totaling 630 policy targets. The arm approached and the gripper changed its opening, but the jaws did not reach a pose from which they could straddle the box. |
 
-![Physical camera view at target 20 of chunk 21](media/real-alignment.jpg)
+![Physical camera view at target 20 of chunk 21](images/real-alignment.jpg)
 
 Chunk 21, target 20. The left fingertip still overlaps the yellow box, with clearance on the right.
 
