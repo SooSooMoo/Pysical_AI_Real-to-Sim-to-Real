@@ -23,6 +23,9 @@ Chunk 21, target 20. The left fingertip still overlaps the yellow box, with clea
 
 [Watch the 21-chunk approach from the physical camera (MP4, 17 seconds)](media/real-rollout.mp4) — A time-lapse assembled from 85 camera images saved during the trial, in capture order at five frames per second. Playback does not represent real-time robot speed.
 
+[Viewing the approach maneuver for Section 21 via the onboard camera (real-rollout.mp4, 17 seconds)] — A time-lapse reconstructed from 85 images captured during the test, played back in the order they were taken at a rate of 5 frames per second. The speed shown does not reflect the actual operational speed.
+▲ We have not yet succeeded in grasping the target object with the actual hardware.
+
 ## Where the physical grasp failed
 
 At targets 10–20 of chunk 21, the **horizontal image coordinate** of the box center lay between the fingertips. The left fingertip still overlapped the top face, while a gap remained between the right jaw and the right edge of the box. The center coordinate alone cannot establish that both jaws have room to descend along the sides.
