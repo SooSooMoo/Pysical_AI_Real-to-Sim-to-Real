@@ -6,7 +6,7 @@
 
 ## Experimental setup
 
-We recreated the SO-101, box, bowl, and work camera in Isaac Sim and Isaac Lab on Runpod. We recorded images and joint states synchronized with teacher commands. We fine-tuned ACT and compared predictions on saved images using a local Ubuntu environment. On hardware, we used the laterally offset pose from frame 47 of successful demonstration EP10 as the starting reference. The policy takes a camera image and joint state and outputs a chunk of 30 joint targets. We limited speed and command displacement on hardware, and an operator confirmed continuation between chunks.
+We recreated the SO-101, box, bowl, and work camera in Isaac Sim and Isaac Lab on Runpod. We recorded images and joint states synchronized with teacher commands. We fine-tuned ACT(I adjusted the workpiece position by approximately 5 mm in the front-to-back and left-to-right directions.) and compared predictions on saved images using a local Ubuntu environment. On hardware, we used the laterally offset pose from frame 47 of successful demonstration EP10 as the starting reference. The policy takes a camera image and joint state and outputs a chunk of 30 joint targets. We limited speed and command displacement on hardware, and an operator confirmed continuation between chunks.
 
 ## Training and evaluation
 
