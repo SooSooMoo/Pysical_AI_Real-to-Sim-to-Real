@@ -1,0 +1,21 @@
+﻿trial,placement_from_operator,box_px_x,box_px_y,meaning_for_robot,sim_training_range_this_side,result,notes
+1,demo spot,244,240,-,-,success,
+2,demo spot,241,240,-,-,success,
+3,demo spot,243,243,-,-,success,
+4,demo spot,242,240,-,-,success,
+5,demo spot,242,240,-,-,success,
+6,demo spot,244,237,-,-,success,
+7,demo spot,245,240,-,-,success,
+8,demo spot,244,234,-,-,success,
+9,left 1cm,258,242,toward bowl,2 cm,success,
+10,left 2cm,279,249,toward bowl,2 cm,fail,jaws reach box but cannot close on it; never lifted
+11,left 3cm,295,243,toward bowl,2 cm (outside),fail,box pushed over onto its side; never lifted
+12,right 1cm,223,239,away from bowl,4 cm,success,first grasp missed; re-grasped and placed
+13,right 2cm,197,226,away from bowl,4 cm,fail,jaws land near demo spot; box not grasped
+14,right 3cm,177,219,away from bowl,4 cm,fail,
+15,far 1cm,236,264,away from robot base,4 cm,fail,
+16,far 2cm,228,287,away from robot base,4 cm,fail,
+17,far 3cm,224,310,away from robot base,4 cm,fail,
+18,near 1cm,247,228,toward robot base,4 cm,success,
+19,near 2cm,254,210,toward robot base,4 cm,fail,
+20,near 3cm,256,186,toward robot base,4 cm,success,
