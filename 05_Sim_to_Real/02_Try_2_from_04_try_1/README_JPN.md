@@ -131,6 +131,10 @@ Try 2では次の2点を変えた。
 - [18回目：手前に1 cm。成功](video/simv3_020000_trial18_near1cm_success.mp4)
 - [10回目：左に2 cm。箱を挟めず失敗](video/simv3_020000_trial10_left2cm_fail.mp4)
 
+スマホで横から撮影した動画。
+
+- [フォロワー、ワーク、皿、カメラ含めた映像](video/sideview_trial03_demo_spot_success_mosaic.mp4)
+
 ## 分かったこと
 
 1. **実演と同じ条件なら、co-trainingのモデルは安定して作業を完遂できる。** ③では10回目で初めて成功したが、今回は同じ位置で8回中8回成功した。
