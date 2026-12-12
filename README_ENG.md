@@ -69,8 +69,8 @@
 <table>
   <tr>
     <td align="center">
-      <img src="05_Sim_to_Real/02_Try_1-B_from_04_try_1/images/real_vs_sim_phases.jpg" width="90%">
-      <br><b> evaluation on the real robot (top) and the simulation teacher (bottom) </b>
+      <img src="05_Sim_to_Real/02_Try_1-B_from_04_try_1/images/sim_vs_real_phases.jpg" width="90%">
+      <br><b> the simulation teacher (top) and evaluation on the real robot (bottom) </b>
     </td>
   </tr>
 </table>

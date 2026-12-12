@@ -70,8 +70,8 @@
 <table>
   <tr>
     <td align="center">
-      <img src="05_Sim_to_Real/02_Try_1-B_from_04_try_1/images/real_vs_sim_phases.jpg" width="90%">
-      <br><b> 実機での評価（上）とシミュレーションの教師（下） </b>
+      <img src="05_Sim_to_Real/02_Try_1-B_from_04_try_1/images/sim_vs_real_phases.jpg" width="90%">
+      <br><b> シミュレーションの教師（上）と実機での評価（下） </b>
     </td>
   </tr>
 </table>
