@@ -78,8 +78,11 @@ Runpod内でVS Code CLIが準備済みなら、`./code tunnel user login --provi
 
 | ファイル | 内容 |
 | --- | --- |
-| [scene_take02_rim_check.py](code/) | 机、動くワーク、おわんを配置 |
-| [test_take02_rim_clearance_verified.py](code/) | 把持から投入までを実行し、動画とCSVを保存 |
+| [scene_take02_rim_check.py](code/scene_take02_rim_check.py) | 机、動くワーク、おわんを配置 |
+| [test_take02_rim_clearance_verified.py](code/test_take02_rim_clearance_verified.py) | 把持から投入までを実行し、動画とCSVを保存 |
+| [scene_take02_visual_candidate.py](code/scene_take02_visual_candidate.py) | `replay_take02_visual_aligned.py` が読み込むシーン。実機画像に合わせる候補として、ワークの傾きを約35°、おわんの色を暗い赤に変更（いずれも実測値ではない） |
+| [replay_take02_visual_aligned.py](code/replay_take02_visual_aligned.py) | 同じ把持・投入の動きを、確認用カメラを実機の視点に合わせて再生し、動画とCSVを `results/take02/camera_alignment/visual_aligned_replay_<実行時刻>/` に保存。`results/task02/` の成果物はこのスクリプトの出力 |
+| [make_take02_states_json.py](code/make_take02_states_json.py) | 元データから `take02_states.json` を生成 |
 | `take02_states.json` | 実演の関節実測値。元データZIPから下記の手順で生成可能 |
 
 JSONが準備済みなら、次の「動画とCSVの生成」へ進む。
@@ -87,6 +90,13 @@ JSONが準備済みなら、次の「動画とCSVの生成」へ進む。
 ### 実演からJSONを生成
 
 `so101_yellow_pick_place_20_trimmed_v1.zip` を作業フォルダーに転送する。動画再生用のPythonと切り離して依存関係を扱うため、Parquet読み出し用の `pyarrow` をプロジェクト内の `.data-deps` に入れる。
+
+```bash
+cd /workspace/step10
+unzip -n so101_yellow_pick_place_20_trimmed_v1.zip
+/isaac-sim/python.sh -m pip install --target "$PWD/.data-deps" pyarrow
+PYTHONPATH="$PWD/.data-deps${PYTHONPATH:+:$PYTHONPATH}" /isaac-sim/python.sh make_take02_states_json.py
+```
 
 ### 動画とCSVの生成
 

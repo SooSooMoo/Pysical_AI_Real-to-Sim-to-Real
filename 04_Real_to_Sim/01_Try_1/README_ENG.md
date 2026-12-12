@@ -78,8 +78,11 @@ Place the following files in `/workspace/step10`.
 
 | File | Purpose |
 | --- | --- |
-| [scene_take02_rim_check.py](code/) | Builds the table, movable workpiece, and bowl |
-| [test_take02_rim_clearance_verified.py](code/) | Runs the grasp and placement trial and saves the video and CSV |
+| [scene_take02_rim_check.py](code/scene_take02_rim_check.py) | Builds the table, movable workpiece, and bowl |
+| [test_take02_rim_clearance_verified.py](code/test_take02_rim_clearance_verified.py) | Runs the grasp and placement trial and saves the video and CSV |
+| [scene_take02_visual_candidate.py](code/scene_take02_visual_candidate.py) | Scene loaded by `replay_take02_visual_aligned.py`. As candidates for matching the real camera image, the workpiece rotation is about 35° and the bowl is a darker red (neither is a measured value) |
+| [replay_take02_visual_aligned.py](code/replay_take02_visual_aligned.py) | Replays the same grasp and placement with the review camera aligned to the real camera view, and saves the video and CSV in `results/take02/camera_alignment/visual_aligned_replay_<run time>/`. The files in `results/task02/` are its output |
+| [make_take02_states_json.py](code/make_take02_states_json.py) | Generates `take02_states.json` from the source dataset |
 | `take02_states.json` | Measured joint positions for the demonstration, generated from the source dataset ZIP |
 
 If the JSON already exists, proceed to **Generate the video and CSV**.
@@ -87,6 +90,13 @@ If the JSON already exists, proceed to **Generate the video and CSV**.
 ### Export the demonstration to JSON
 
 Upload `so101_yellow_pick_place_20_trimmed_v1.zip` to the project directory. Install `pyarrow` in the project-local `.data-deps` directory to keep the Parquet dependency separate from the simulator's environment.
+
+~~~bash
+cd /workspace/step10
+unzip -n so101_yellow_pick_place_20_trimmed_v1.zip
+/isaac-sim/python.sh -m pip install --target "$PWD/.data-deps" pyarrow
+PYTHONPATH="$PWD/.data-deps${PYTHONPATH:+:$PYTHONPATH}" /isaac-sim/python.sh make_take02_states_json.py
+~~~
 
 ### Generate the video and CSV
 
