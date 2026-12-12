@@ -1,6 +1,6 @@
 # 05 · Sim-to-real experiments with the SO-101
 
-[日本語](README_JPN.md) · [Project overview](../)
+[日本語](README_JPN.md) · [Project overview](../../)
 
 **Status as of December 2, 2026.** The goal is for an ACT (Action Chunking Transformer) policy trained in simulation to use natural camera images and joint readings from the physical robot to grasp a yellow box, carry it to a bowl, and release it inside. The physical arm approached the box, but its left jaw remained over the top face and the arm moved back. **This policy has yet to grasp, carry, and deposit the box on hardware.** 
 
