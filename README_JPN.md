@@ -17,7 +17,7 @@
 
 - **[Japanese — Try1_ROADMAP_JPN.md](Try1_ROADMAP_JPN.md)**
 
-## 実タスク
+## 実タスクイメージ
 
 ① [SO-101実機セットアップ](01_SO-101_hardware_setup/README_JPN.md) <br>
 
