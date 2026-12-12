@@ -152,7 +152,7 @@ The teleoperation and recording code is in [code/](code/).
 | [so101_camera_preview.py](code/so101_camera_preview.py) | Windows | Shows the live view while switching camera numbers (02-1 A) |
 | [so101_camera_share.py](code/so101_camera_share.py) | Windows | Keeps writing the camera image to `so101-camera-share/latest.jpg`. Keep it running while recording |
 | [so101_camera_receive_check.py](code/so101_camera_receive_check.py) | Ubuntu (WSL) | Checks for 10 seconds that the shared image arrives and keeps updating |
-| [so101_shared_camera.py](code/so101_shared_camera.py) | Ubuntu (WSL) | Reads the shared image as a LeRobot camera (`so101_shared_jpeg`). Same file as in ③'s [code/](../03_Imitation_learning_and_hardware_evaluation/01_Try_1/code/) |
+| [so101_shared_camera.py](code/so101_shared_camera.py) | Ubuntu (WSL) | Reads the shared image as a LeRobot camera (`so101_shared_jpeg`). Same file as in ③'s [code/](../../03_Imitation_learning_and_hardware_evaluation/01_Try_1/code/) |
 | [record_shared_camera.py](code/record_shared_camera.py) | Ubuntu (WSL) | Registers `so101_shared_camera.py`, then starts LeRobot recording (`lerobot_record`) |
 | [collect_so101_demos.sh](code/collect_so101_demos.sh) | Ubuntu (WSL) | The 02-3 collection procedure. Each take records 35 seconds, asks for the result, and then runs 30 seconds of teleoperation without recording to return the arms to the start pose |
 

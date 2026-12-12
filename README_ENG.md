@@ -29,20 +29,20 @@
   </tr>
 </table>
 
-② [Demonstration data collection](02_Demonstration_data_collection/README_ENG.md)  <br>
+② [Demonstration data collection](02_Demonstration_data_collection/01_Try_1/README_ENG.md)  <br>
 
 <table>
   <tr>
     <td align="center">
-      <img src="02_Demonstration_data_collection/images/all_character_completed.png" width="33%">
+      <img src="02_Demonstration_data_collection/01_Try_1/images/all_character_completed.png" width="33%">
       <br><b> work environment </b>
     </td>
   </tr>
 </table>
 
-　　Performed teleoperation ( [video of the process: teleoperation.mp4](02_Demonstration_data_collection/video/) )<br>
+　　Performed teleoperation ( [video of the process: teleoperation.mp4](02_Demonstration_data_collection/01_Try_1/video/) )<br>
 　　and saved data from 20 successful trials<br>
-　　　　⇒　[Collected video data](02_Demonstration_data_collection/datasets/video/)
+　　　　⇒　[Collected video data](02_Demonstration_data_collection/01_Try_1/datasets/video/)
 
 ③ [Imitation learning and hardware evaluation](03_Imitation_learning_and_hardware_evaluation/01_Try_1/README_ENG.md)  <br>
 

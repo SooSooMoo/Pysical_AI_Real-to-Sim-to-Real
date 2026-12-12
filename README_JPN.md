@@ -30,20 +30,20 @@
   </tr>
 </table>
 
-② [実演データの収集](02_Demonstration_data_collection/README_JPN.md)  <br>
+② [実演データの収集](02_Demonstration_data_collection/01_Try_1/README_JPN.md)  <br>
 
 <table>
   <tr>
     <td align="center">
-      <img src="02_Demonstration_data_collection/images/all_character_completed.png" width="33%">
+      <img src="02_Demonstration_data_collection/01_Try_1/images/all_character_completed.png" width="33%">
       <br><b> 作業環境 </b>
     </td>
   </tr>
 </table>
 
-　　テレオペレーション( [様子の動画:teleoperation.mp4](02_Demonstration_data_collection/video/) )を実施し、<br>
+　　テレオペレーション( [様子の動画:teleoperation.mp4](02_Demonstration_data_collection/01_Try_1/video/) )を実施し、<br>
 　　20回の成功データを保存した<br>
-  　　　　⇒　[収集した動画データ](02_Demonstration_data_collection/datasets/video/)
+  　　　　⇒　[収集した動画データ](02_Demonstration_data_collection/01_Try_1/datasets/video/)
 
 ③ [模倣学習と実機評価](03_Imitation_learning_and_hardware_evaluation/01_Try_1/README_JPN.md)  <br>
 

@@ -155,7 +155,7 @@ SO-101のリーダーを操作し、フォロワーによる「黄緑のワー�
 | [so101_camera_preview.py](code/so101_camera_preview.py) | Windows | カメラ番号を切り替えてライブ映像を表示する（02-1 A） |
 | [so101_camera_share.py](code/so101_camera_share.py) | Windows | カメラ映像を `so101-camera-share/latest.jpg` に書き出し続ける。記録中は起動したままにする |
 | [so101_camera_receive_check.py](code/so101_camera_receive_check.py) | Ubuntu（WSL） | 共有された画像が更新されて届くかを10秒間確認する |
-| [so101_shared_camera.py](code/so101_shared_camera.py) | Ubuntu（WSL） | 共有画像をLeRobotのカメラ（`so101_shared_jpeg`）として読み込む。③の [code/](../03_Imitation_learning_and_hardware_evaluation/01_Try_1/code/) と同じもの |
+| [so101_shared_camera.py](code/so101_shared_camera.py) | Ubuntu（WSL） | 共有画像をLeRobotのカメラ（`so101_shared_jpeg`）として読み込む。③の [code/](../../03_Imitation_learning_and_hardware_evaluation/01_Try_1/code/) と同じもの |
 | [record_shared_camera.py](code/record_shared_camera.py) | Ubuntu（WSL） | `so101_shared_camera.py` を登録してから、LeRobotの記録（`lerobot_record`）を起動する |
 | [collect_so101_demos.sh](code/collect_so101_demos.sh) | Ubuntu（WSL） | 02-3の収集手順。1件ごとに35秒記録し、結果を入力した後、録画なしのテレオペ30秒でアームを開始姿勢へ戻す |
 
