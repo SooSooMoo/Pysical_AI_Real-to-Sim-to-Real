@@ -113,12 +113,12 @@
 
 - **[Toward future tries]**
 
-　Idea 1: Physical AI that washes dishes<br>
-　　　New difficulties: water, wet and slippery objects, and scrubbing motions.<br>
-　Idea 2: Physical AI that tidies up a desk<br>
+　Idea 1: Physical AI that tidies up a desk<br>
 　　　Recognize several objects scattered on a desk and put each in its place<br>
 　　　(pens in the pen holder, blocks in the box, and so on).<br>
 　　　New difficulties: telling several objects apart and sorting them.<br>
+　Idea 2: Physical AI that washes dishes<br>
+　　　New difficulties: water, wet and slippery objects, and scrubbing motions.<br>
 　Idea 3: Physical AI that folds laundry<br>
 　　　Spread out a towel or shirt and fold it into a set shape.<br>
 　　　New difficulty: soft objects that change shape with every grasp.<br>
