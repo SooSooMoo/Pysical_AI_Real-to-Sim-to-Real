@@ -2,7 +2,7 @@
 
 白いSO-101フォロワーが黄色いワークをつかみ、赤いおわんに入れる作業をIsaac Labで再現した。ロードマップ②で収集した成功実演20件のうち、`take02` を使用した。仮想環境では、実演の関節データをもとにワークを把持し、縁を越える搬送軌道に調整してから、おわんの中に投入した。
 
-[SO-101全体ロードマップ](https://github.com/SooSooMoo/Pysical_AI_Real-to-Sim-to-Real/blob/main/ROADMAP_JPN.md)
+[SO-101全体ロードマップ](https://github.com/SooSooMoo/Pysical_AI_Real-to-Sim-to-Real/blob/main/Try1_ROADMAP_JPN.md)
 
 ## 実行環境
 

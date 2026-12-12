@@ -15,7 +15,7 @@
 
 ## スケジュール
 
-- **[Japanese — ROADMAP_JPN.md](ROADMAP_JPN.md)**
+- **[Japanese — Try1_ROADMAP_JPN.md](Try1_ROADMAP_JPN.md)**
 
 ## 実タスク
 
