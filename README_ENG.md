@@ -13,6 +13,7 @@
 ・We teleoperated the SO-101 to collect actual machine data, created a model using imitation learning, and evaluated it on the actual machine. <br>
 
 ## Schedule
+■Try1: Purpose: complete one end-to-end run. [Demonstrations] The workpiece was kept in the same position, and 20 teleoperated demonstrations were recorded for data collection.
 
 - **[English — Try1_ROADMAP_ENG.md](Try1_ROADMAP_ENG.md)**
 
