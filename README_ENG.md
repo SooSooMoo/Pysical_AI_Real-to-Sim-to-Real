@@ -3,15 +3,6 @@
 ・Collect data from the actual robot, build a model using imitation learning, and evaluate it on the physical robot.<br>
 ・Control models, learned and verified through simulation, are translated into actions performed by an actual robot.
 
-## Introduction
-・Having implemented VLA through simulations in Isaac Lab, I now want to deploy it on an actual robot.<br>
-　I am currently developing a concept for Real-to-Sim and Sim-to-Real pipeline.<br>
-・I have mapped out the concept into a schedule. Please review the schedule below.<br><br>
-
-・Based on the schedule, we proceeded with the purchase of a robot arm and a camera arm—including the assembly of the latter—and established a teleoperation environment.<br>
-・First of all, I decided to proceed with Pick and Place. <br>
-・We teleoperated the SO-101 to collect actual machine data, created a model using imitation learning, and evaluated it on the actual machine. <br>
-
 ## Schedule
 ■Try1: Purpose: complete one end-to-end run. [Demonstrations] The workpiece was kept in the same position, and 20 teleoperated demonstrations were recorded for data collection.
 
