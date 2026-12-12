@@ -1,7 +1,7 @@
 # Pysical_AI_Real-to-Sim_and_Sim-to-Real
 
 ・Collect data from the actual robot, build a model using imitation learning, and evaluate it on the physical robot.<br>
-・Control models, learned and verified through simulation, are translated into actions performed by an actual robot.
+・Data are augmented through simulation, and control models learned and verified there are translated into actions performed by an actual robot.
 
 ## Schedule
 ■Try1: Purpose: complete one end-to-end run. [Demonstrations] Teleoperation was performed with the workpiece at a single position, <br>
