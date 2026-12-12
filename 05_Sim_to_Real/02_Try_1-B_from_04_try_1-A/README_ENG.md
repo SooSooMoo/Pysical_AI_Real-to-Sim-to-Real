@@ -1,6 +1,6 @@
-# 05　SO-101 Sim-to-Real Experiment — Try 2 (from the ④ Try 1 scene)
+# 05　SO-101 Sim-to-Real Experiment — Try 1-B (from the ④ Try 1 scene)
 
-[日本語](README_JPN.md) · [Project overview](../../) · [Try 1](../01_Try_1-A/README_ENG.md)
+[日本語](README_JPN.md) · [Project overview](../../) · [Try 1-A](../01_Try_1-A/README_ENG.md)
 
 **As of December 8, 2026.** ACT was trained on a mix of the 20 real demonstrations and 100 demonstrations produced by a scripted teacher in the virtual scene reproduced in ④ (co-training), then evaluated 20 times on the real robot. **In all 8 trials with the box at the demonstration spot, the robot grasped the box and dropped it into the bowl.** With the box shifted by 1–3 cm, 4 of 12 trials succeeded, for a total of **12 of 20**. Although the simulation spread the box position by up to 4 cm, on the real robot the model coped with position changes of only about 1 cm.
 
@@ -8,13 +8,13 @@
 
 Top: the first real-robot evaluation trial (the trained ACT running autonomously). Bottom: a simulation-teacher demonstration. Both follow the same order: open the jaws above the box → descend and grasp → lift and swing → release above the bowl → return near the start pose.
 
-## What changed from Try 1
+## What changed from Try 1-A
 
-In [Try 1](../01_Try_1-A/README_ENG.md), an ACT trained only on simulation images approached the box on the real robot but did not grasp it. The main cause was judged to be the **difference in appearance between simulation and real images**.
+In [Try 1-A](../01_Try_1-A/README_ENG.md), an ACT trained only on simulation images approached the box on the real robot but did not grasp it. The main cause was judged to be the **difference in appearance between simulation and real images**.
 
-Try 2 changed two things.
+Try 1-B changed two things.
 
-| Item | Try 1 | Try 2 |
+| Item | Try 1-A | Try 1-B |
 |---|---|---|
 | Training data | Simulation demonstrations only | **20 real demonstrations + simulation demonstrations**, mixed (co-training) |
 | Simulation demonstrations | A few demonstrations based on replaying take02 | An **IK-driven teacher** in the scene reproduced in ④ Try 1 generates demonstrations automatically while varying box position, orientation, lighting and colors |
