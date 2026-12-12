@@ -81,7 +81,7 @@ Runpod内でVS Code CLIが準備済みなら、`./code tunnel user login --provi
 | [scene_take02_rim_check.py](code/scene_take02_rim_check.py) | 机、動くワーク、おわんを配置 |
 | [test_take02_rim_clearance_verified.py](code/test_take02_rim_clearance_verified.py) | 把持から投入までを実行し、動画とCSVを保存 |
 | [scene_take02_visual_candidate.py](code/scene_take02_visual_candidate.py) | `replay_take02_visual_aligned.py` が読み込むシーン。実機画像に合わせる候補として、ワークの傾きを約35°、おわんの色を暗い赤に変更（いずれも実測値ではない） |
-| [replay_take02_visual_aligned.py](code/replay_take02_visual_aligned.py) | 同じ把持・投入の動きを、確認用カメラを実機の視点に合わせて再生し、動画とCSVを `results/take02/camera_alignment/visual_aligned_replay_<実行時刻>/` に保存。`results/task02/` の `_visual_aligned_replay` の2ファイルはこのスクリプトの出力 |
+| [replay_take02_visual_aligned.py](code/replay_take02_visual_aligned.py) | 同じ把持・投入の動きを、確認用カメラを実機の視点に合わせて再生し（ロボットの黄色い部品は白に塗り替える）、動画とCSVを `results/take02/camera_alignment/visual_aligned_replay_<実行時刻>/` に保存。`results/task02/` の `_visual_aligned_replay` の2ファイルはこのスクリプトの出力 |
 | [make_take02_states_json.py](code/make_take02_states_json.py) | 元データから `take02_states.json` を生成 |
 | `take02_states.json` | 実演の関節実測値。元データZIPから下記の手順で生成可能 |
 
@@ -104,6 +104,6 @@ FFmpegが見つからない場合は、`imageio-ffmpeg` に同梱される実行
 
 成果物は `/workspace/step10` に保存される。
 
-- [take02_rim_clearance_corrected_lift5_depth6.3.mp4](results/task02/take02_rim_clearance_corrected_lift5_depth6.3.mp4) は4-1の作業環境と、把持から投入までの動画。
+- [take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.mp4](results/task02/take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.mp4) は4-1の作業環境と、把持から投入までの動画。`replay_take02_visual_aligned.py` で、ロボットの色（付属モデルの黄色を白に塗り替え）、確認用カメラの視点、ワークの傾き（約35°）を実機に合わせて再生した。CSVは [take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.csv](results/task02/take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.csv)。ワークの傾きやおわんの色を変えているため、数値は4-2と一致しない。
 - [take02_rim_clearance_corrected_lift5_depth6.3.csv](results/task02/take02_rim_clearance_corrected_lift5_depth6.3.csv) はワーク中心のXYZ、最下端と縁の高低差、おわん中心から最外角までの距離、解放の許可、各関節の目標角と実測角の時系列。4-2の数値結果の根拠。
-- [take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.mp4](results/task02/take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.mp4) と [take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.csv](results/task02/take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.csv) は、`replay_take02_visual_aligned.py` で同じ動きを再生し、確認用カメラを実機の視点に合わせて撮り直したもの。ワークの傾きを約35°、おわんの色を暗い赤に変えた候補のシーンなので、数値は4-2と一致しない。
+- [take02_rim_clearance_corrected_lift5_depth6.3.mp4](results/task02/take02_rim_clearance_corrected_lift5_depth6.3.mp4) は、4-2の数値を出した実行の動画。`test_take02_rim_clearance_verified.py` の出力で、ロボットは付属モデルの黄色のまま、ワークの傾きは約15°。見た目を実機に合わせる前の途中段階の動画。
