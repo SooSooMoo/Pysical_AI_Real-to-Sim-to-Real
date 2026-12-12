@@ -20,3 +20,18 @@
 | 5. Sim-to-Real | **5-2 Validate on hardware** | Test the refined policy on the white follower and compare its success rate with the baseline from Phase 3. | **Completed** |
 
 **"MimicAndCapture"**: Mimic and Capture — the “Hello World” of robot data collection.Follow the motion. Record the scene. Save the data.<br>I came up with the name.
+
+## Camera settings record (Try1)
+
+Exposure, white balance, and focus were left on automatic, and their values were not recorded. In Try2 they will be switched to manual, fixed, and recorded here.
+
+| Item | Try1 value | Source |
+| --- | --- | --- |
+| Resolution | 640 × 480 (camera default) | [so101_shared_camera.py](02_Demonstration_data_collection/01_Try_1/code/so101_shared_camera.py) |
+| Exposure, white balance, focus | Automatic (not set) | [so101_camera_share.py](02_Demonstration_data_collection/01_Try_1/code/so101_camera_share.py) |
+| Image save interval | Every 0.1 s (measured about 8 frames/s) | so101_camera_share.py, Phase 2 README |
+| Image format | JPEG (OpenCV default quality) | so101_camera_share.py |
+| Recording and control rate | 30 fps (the same image is reused) | Phase 3 evaluation script |
+| Camera height | 35 cm (as of Sim-to-Real Try 1-B) | [Try 1-B README](05_Sim_to_Real/02_Try_1-B_from_04_try_1/README_ENG.md) |
+| Image correction | Rotation of about −15.5° plus a shift (Try 1-B evaluation) | [rollout_warp.py](05_Sim_to_Real/02_Try_1-B_from_04_try_1/code/rollout_warp.py) |
+| Lighting | Daytime for demo collection, nighttime for evaluation (room lights) | [Phase 3 README](03_Imitation_learning_and_hardware_evaluation/01_Try_1/README_ENG.md) |

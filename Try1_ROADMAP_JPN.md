@@ -20,3 +20,18 @@
 | ⑤ Sim-to-Real | **5-2 実機での検証** | 改善したモデルを白いフォロワーで試し、③で記録した成功率と比較する。 | **完了** |
 
 **MimicAndCapture**（動きのまねとデータ記録）――これはロボットのデータ収集における「Hello World」のようなものです。動きを模倣し、場面を記録し、データを保存する。この名前は私が考案しました。
+
+## カメラ設定の記録（Try1）
+
+露出・ホワイトバランス・ピントは自動のままで、値は記録していない。Try2では手動に切り替えて値を固定し、ここに記録する。
+
+| 項目 | Try1の値 | 出典 |
+| --- | --- | --- |
+| 解像度 | 640 × 480（カメラの既定値） | [so101_shared_camera.py](02_Demonstration_data_collection/01_Try_1/code/so101_shared_camera.py) |
+| 露出・ホワイトバランス・ピント | 自動（設定していない） | [so101_camera_share.py](02_Demonstration_data_collection/01_Try_1/code/so101_camera_share.py) |
+| 画像の保存間隔 | 0.1秒ごと（実測で約8枚/秒） | so101_camera_share.py、②のREADME |
+| 画像の形式 | JPEG（OpenCVの既定の画質） | so101_camera_share.py |
+| 記録・制御の周期 | 30 fps（同じ画像が繰り返し使われる） | ③の評価スクリプト |
+| カメラの高さ | 35 cm（⑤ Try 1-Bの時点） | [⑤ Try 1-BのREADME](05_Sim_to_Real/02_Try_1-B_from_04_try_1/README_JPN.md) |
+| 画像の補正 | 約−15.5°の回転と平行移動（⑤ Try 1-Bの評価時） | [rollout_warp.py](05_Sim_to_Real/02_Try_1-B_from_04_try_1/code/rollout_warp.py) |
+| 照明 | 実演の収集は日中、評価は夜間（部屋の照明） | [③のREADME](03_Imitation_learning_and_hardware_evaluation/01_Try_1/README_JPN.md) |
