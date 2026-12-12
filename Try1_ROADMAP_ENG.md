@@ -2,8 +2,6 @@
 
 　　* Camera and other settings/parameters are listed at the bottom.
 
-**Goal:** Use demonstrations collected on the physical robot to train and refine a policy in simulation, then test it on the physical robot.
-
 | Phase | Task | Steps and completion criteria | Status |
 | --- | --- | --- | --- |
 | 1. [SO-101 hardware setup](01_SO-101_hardware_setup/README_ENG.md)  | 1-1 Prepare the PC | Set up Ubuntu and LeRobot. Verify USB connectivity and serial port permissions. | Completed |
