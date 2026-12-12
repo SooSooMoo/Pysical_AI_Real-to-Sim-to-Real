@@ -33,3 +33,23 @@
 | カメラの高さ | 35 cm（⑤ Try 1-Bの時点） | [⑤ Try 1-BのREADME](05_Sim_to_Real/02_Try_1-B_from_04_try_1/README_JPN.md) |
 | 画像の補正 | 約−15.5°の回転と平行移動（⑤ Try 1-Bの評価時） | [rollout_warp.py](05_Sim_to_Real/02_Try_1-B_from_04_try_1/code/rollout_warp.py) |
 | 照明 | 実演の収集は日中、評価は夜間（部屋の照明） | [③のREADME](03_Imitation_learning_and_hardware_evaluation/01_Try_1/README_JPN.md) |
+
+## 作業スペース配置の記録（Try1）
+
+基準点は、フォロワーの台座の回転軸（`shoulder_pan`）を天板に投影した点。前後左右は、フォロワーの背後から作業スペースを見た向きで表す（左はおわんの側、手前は台座の側）。天板の高さを0とする。
+
+| 対象 | Try1の値 | 出典 |
+| --- | --- | --- |
+| フォロワー（白） | 台座をクランプで机に固定。リーダー（黒）も同様 | [①のREADME](01_SO-101_hardware_setup/README_JPN.md) |
+| ワーク（黄色の箱） | 長さ8.7 cm、幅4.4 cm、高さ2.5 cm。質量は未測定（シミュレーションでは仮に30 g） | [④のREADME](04_Real_to_Sim/01_Try_1/README_JPN.md) |
+| ワークの位置（実測） | 前22 cm・右8 cm | ④のREADME |
+| ワークの位置（シミュレーションで合わせた値） | 前21 cm・右4.5 cm、平面内で約15°傾ける | ④のREADME |
+| ワークの向き（⑤ Try 1-Bの評価時） | 約15°斜め。実演20件の大半と同じ向き | [⑤ Try 1-BのREADME](05_Sim_to_Real/02_Try_1-B_from_04_try_1/README_JPN.md) |
+| おわん（濃い赤） | 内径17.0 cm、外径17.4 cm、深さ6.3 cm。底の外径は未測定（シミュレーションでは仮に10.8 cm） | ④のREADME |
+| おわんの位置（実測） | 前22 cm・左8 cm | ④のREADME |
+| おわんの位置（シミュレーションで合わせた値） | 前22 cm・左12 cm | ④のREADME |
+| 位置の印（⑤ Try 1-Bの評価時） | 実演の位置にセロハンテープで印を付け、毎回その位置に置く | ⑤ Try 1-BのREADME |
+| カメラ | カメラアームに取り付け、作業スペースをロボットの向かい側から撮影。高さ35 cm（⑤ Try 1-Bの時点） | [②のREADME](02_Demonstration_data_collection/01_Try_1/README_JPN.md)、⑤ Try 1-BのREADME |
+| 卓面 | 白い布 | ⑤ Try 1-Bの比較画像 |
+
+実測値とシミュレーションの値の差は、④で映像比較と把持試験から調整したもの。カメラの水平位置と向き、実演時のカメラの高さは記録していない。Try2では、カメラの位置・高さ・向きも実測して記録する。

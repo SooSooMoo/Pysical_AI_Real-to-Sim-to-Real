@@ -33,3 +33,23 @@ Exposure, white balance, and focus were left on automatic, and their values were
 | Camera height | 35 cm (as of Sim-to-Real Try 1-B) | [Try 1-B README](05_Sim_to_Real/02_Try_1-B_from_04_try_1/README_ENG.md) |
 | Image correction | Rotation of about −15.5° plus a shift (Try 1-B evaluation) | [rollout_warp.py](05_Sim_to_Real/02_Try_1-B_from_04_try_1/code/rollout_warp.py) |
 | Lighting | Daytime for demo collection, nighttime for evaluation (room lights) | [Phase 3 README](03_Imitation_learning_and_hardware_evaluation/01_Try_1/README_ENG.md) |
+
+## Workspace layout record (Try1)
+
+The reference point is the follower base's rotation axis (`shoulder_pan`) projected onto the tabletop. Directions are as seen from behind the follower looking at the workspace (left is the bowl side, near is the base side). The tabletop is height 0.
+
+| Item | Try1 value | Source |
+| --- | --- | --- |
+| Follower (white) | Base clamped to the table. The leader (black) is clamped the same way | [Phase 1 README](01_SO-101_hardware_setup/README_ENG.md) |
+| Workpiece (yellow box) | 8.7 cm long, 4.4 cm wide, 2.5 cm high. Mass not measured (30 g assumed in simulation) | [Phase 4 README](04_Real_to_Sim/01_Try_1/README_ENG.md) |
+| Workpiece position (measured) | 22 cm forward, 8 cm right | Phase 4 README |
+| Workpiece position (tuned in simulation) | 21 cm forward, 4.5 cm right, rotated about 15° in the plane | Phase 4 README |
+| Workpiece orientation (Try 1-B evaluation) | About 15° at an angle, as in most of the 20 demonstrations | [Try 1-B README](05_Sim_to_Real/02_Try_1-B_from_04_try_1/README_ENG.md) |
+| Bowl (dark red) | Inner diameter 17.0 cm, outer diameter 17.4 cm, depth 6.3 cm. Bottom outer diameter not measured (10.8 cm assumed in simulation) | Phase 4 README |
+| Bowl position (measured) | 22 cm forward, 8 cm left | Phase 4 README |
+| Bowl position (tuned in simulation) | 22 cm forward, 12 cm left | Phase 4 README |
+| Position marks (Try 1-B evaluation) | Demonstration positions marked with cellophane tape; objects placed there every time | Try 1-B README |
+| Camera | Mounted on a camera arm, viewing the workspace from the side opposite the robot. Height 35 cm (as of Try 1-B) | [Phase 2 README](02_Demonstration_data_collection/01_Try_1/README_ENG.md), Try 1-B README |
+| Table surface | White cloth | Try 1-B comparison image |
+
+The differences between measured and simulation values come from tuning in Phase 4 by video comparison and grasp tests. The camera's horizontal position and direction, and its height during the demonstrations, were not recorded. In Try2, the camera's position, height, and direction will also be measured and recorded.
