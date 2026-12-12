@@ -2,7 +2,7 @@
 
 This project recreates a pick-and-place task in Isaac Lab. The white SO-101 follower picks up a yellow workpiece and places it in a red bowl. The simulation uses `take02`, one of 20 successful demonstrations collected in Stage ②. The recorded joint positions provided the starting trajectory. The simulated transport motion was adjusted to clear the rim before releasing the workpiece.
 
-[Project roadmap](https://github.com/SooSooMoo/Pysical_AI_Real-to-Sim-to-Real/blob/main/Try1_ROADMAP_JPN.md) · [Japanese README](./README_JPN.md)
+[Project roadmap](https://github.com/SooSooMoo/Pysical_AI_Real-to-Sim-to-Real/blob/main/Try1_ROADMAP_ENG.md) · [Japanese README](./README_JPN.md)
 
 ## Runtime Environment
 
