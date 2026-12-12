@@ -50,3 +50,32 @@
 　　We provided the model with video of the current operating environment and evaluated its performance on the actual hardware. <br>
 　　　　⇒　[Video of successful evaluation](03_Imitation_learning_and_hardware_evaluation/01_Try_1/video_evaluation/)
 
+④ [Real-to-Sim](04_Real_to_Sim/01_Try_1/README_ENG.md)  <br>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="04_Real_to_Sim/01_Try_1/images/take02_real_vs_sim.jpg" width="66%">
+      <br><b> demonstration (top) and its reproduction in simulation (bottom) </b>
+    </td>
+  </tr>
+</table>
+
+　　Recreated the workspace in Isaac Lab and replayed the grasp-and-place task with the joint motion of demonstration take02<br>
+　　　　⇒　[Videos of the reproduction](04_Real_to_Sim/01_Try_1/results/task02/)
+
+⑤ [Sim-to-Real](05_Sim_to_Real/02_Try_1-B_from_04_try_1/README_ENG.md)  <br>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="05_Sim_to_Real/02_Try_1-B_from_04_try_1/images/real_vs_sim_phases.jpg" width="90%">
+      <br><b> evaluation on the real robot (top) and the simulation teacher (bottom) </b>
+    </td>
+  </tr>
+</table>
+
+　　[Try 1-A](05_Sim_to_Real/01_Try_1-A/README_ENG.md): A model trained only on simulation data approached the box on the real robot but did not grasp it<br>
+　　[Try 1-B](05_Sim_to_Real/02_Try_1-B_from_04_try_1/README_ENG.md): Trained on 100 simulation episodes and 20 demonstrations, it succeeded in 12 of 20 trials on the real robot (8 of 8 at the demonstration position)<br>
+　　　　⇒　[Videos of the real-robot evaluation](05_Sim_to_Real/02_Try_1-B_from_04_try_1/video/)
+

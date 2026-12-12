@@ -51,4 +51,33 @@
 　　モデルに、今の作業環境の動画を与えて、実機で評価した <br>
 　　　　　⇒　[評価の成功動画](03_Imitation_learning_and_hardware_evaluation/01_Try_1/video_evaluation/) 
 
+④ [Real-to-Sim](04_Real_to_Sim/01_Try_1/README_JPN.md)  <br>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="04_Real_to_Sim/01_Try_1/images/take02_real_vs_sim.jpg" width="66%">
+      <br><b> 実演（上）と仮想環境での再現（下） </b>
+    </td>
+  </tr>
+</table>
+
+　　作業環境をIsaac Labで再現し、実演take02の関節の動きで、つかんで入れる作業を再生した<br>
+　　　　⇒　[再現の動画](04_Real_to_Sim/01_Try_1/results/task02/)
+
+⑤ [Sim-to-Real](05_Sim_to_Real/02_Try_1-B_from_04_try_1/README_JPN.md)  <br>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="05_Sim_to_Real/02_Try_1-B_from_04_try_1/images/real_vs_sim_phases.jpg" width="90%">
+      <br><b> 実機での評価（上）とシミュレーションの教師（下） </b>
+    </td>
+  </tr>
+</table>
+
+　　[Try 1-A](05_Sim_to_Real/01_Try_1-A/README_JPN.md)：シミュレーションのデータだけで学習したモデルは、実機では箱に近づいたが、つかめなかった<br>
+　　[Try 1-B](05_Sim_to_Real/02_Try_1-B_from_04_try_1/README_JPN.md)：シミュレーションのデータ100本と実演20本で学習し、実機で20回中12回成功（実演と同じ位置では8回中8回）<br>
+　　　　⇒　[実機評価の動画](05_Sim_to_Real/02_Try_1-B_from_04_try_1/video/)
+
  
