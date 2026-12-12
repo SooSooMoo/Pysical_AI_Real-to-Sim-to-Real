@@ -145,3 +145,25 @@ SO-101のリーダーを操作し、フォロワーによる「黄緑のワー�
 今回の検査はファイル構造・数値・時刻の整合性を確認するものであり、全画像が異なることや、カメラと関節データの実時間での同期精度まで保証するものではない。
 
 **結果：成功実演20件を採用し、学習用データセットの準備を完了した。**
+
+## コード
+
+テレオペレーションと記録に使ったコードを [code/](code/) に置いた。
+
+| ファイル | 実行場所 | 内容 |
+| --- | --- | --- |
+| [so101_camera_preview.py](code/so101_camera_preview.py) | Windows | カメラ番号を切り替えてライブ映像を表示する（02-1 A） |
+| [so101_camera_share.py](code/so101_camera_share.py) | Windows | カメラ映像を `so101-camera-share/latest.jpg` に書き出し続ける。記録中は起動したままにする |
+| [so101_camera_receive_check.py](code/so101_camera_receive_check.py) | Ubuntu（WSL） | 共有された画像が更新されて届くかを10秒間確認する |
+| [so101_shared_camera.py](code/so101_shared_camera.py) | Ubuntu（WSL） | 共有画像をLeRobotのカメラ（`so101_shared_jpeg`）として読み込む。③の [code/](../03_Imitation_learning_and_hardware_evaluation/code/) と同じもの |
+| [record_shared_camera.py](code/record_shared_camera.py) | Ubuntu（WSL） | `so101_shared_camera.py` を登録してから、LeRobotの記録（`lerobot_record`）を起動する |
+| [collect_so101_demos.sh](code/collect_so101_demos.sh) | Ubuntu（WSL） | 02-3の収集手順。1件ごとに35秒記録し、結果を入力した後、録画なしのテレオペ30秒でアームを開始姿勢へ戻す |
+
+`collect_so101_demos.sh` は、収集時にターミナルへ直接入力したコマンドを1つのファイルにまとめ直したもの。LeRobotの設定は収集時と同じで、シリアルポートとカメラの共有フォルダーだけを環境変数で指定する。
+
+```bash
+export SO101_ROBOT_PORT=/dev/serial/by-id/<follower-port>
+export SO101_LEADER_PORT=/dev/serial/by-id/<leader-port>
+export SO101_CAMERA_SHARE=/mnt/c/Users/<windows-user>/so101-camera-share
+bash collect_so101_demos.sh 1 5   # 通算1〜5件目
+```
