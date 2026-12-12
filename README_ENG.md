@@ -16,7 +16,7 @@
 
 - **[English — Try1_ROADMAP_ENG.md](Try1_ROADMAP_ENG.md)**
 
-## Actual Tasks
+## Actual Tasks Image
 
 ① [SO-101 hardware setup](01_SO-101_hardware_setup/README_ENG.md) <br>
 
