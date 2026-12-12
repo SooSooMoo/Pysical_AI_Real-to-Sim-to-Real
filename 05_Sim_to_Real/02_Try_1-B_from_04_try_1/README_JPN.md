@@ -169,4 +169,4 @@ Try 1-Bでは次の2点を変えた。
 | `rollout_warp.py` | ローカル | カメラ画像に補正をかけてから、LeRobotの評価処理を実行する |
 | `return_to_start.py` | ローカル | フォロワーを開始姿勢（take02の最初のフレーム）へゆっくり戻す |
 
-ロボットのシリアルポートは環境変数 `SO101_ROBOT_PORT`、カメラアダプター `so101_shared_camera.py`（[③のcode](../../03_Imitation_learning_and_hardware_evaluation/code/)）のフォルダーは `SO101_CAMERA_DIR` で指定する。
+ロボットのシリアルポートは環境変数 `SO101_ROBOT_PORT`、カメラアダプター `so101_shared_camera.py`（[③のcode](../../03_Imitation_learning_and_hardware_evaluation/01_Try_1/code/)）のフォルダーは `SO101_CAMERA_DIR` で指定する。

@@ -15,7 +15,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-# Folder that contains so101_shared_camera.py (see 03_Imitation_learning_and_hardware_evaluation/code)
+# Folder that contains so101_shared_camera.py (see 03_Imitation_learning_and_hardware_evaluation/01_Try_1/code)
 CAMERA_DIR = Path(os.environ.get('SO101_CAMERA_DIR', '<folder-with-so101_shared_camera.py>'))
 sys.path.insert(0, str(CAMERA_DIR))
 import so101_shared_camera  # noqa: E402

@@ -165,4 +165,4 @@ The robot's camera during evaluation (corrected image, top view).
 | `rollout_warp.py` | Local | Applies the camera correction, then runs the LeRobot evaluation |
 | `return_to_start.py` | Local | Slowly moves the follower back to the start pose (first frame of take02) |
 
-Set the robot's serial port with the environment variable `SO101_ROBOT_PORT`, and the folder of the camera adapter `so101_shared_camera.py` ([③ code](../../03_Imitation_learning_and_hardware_evaluation/code/)) with `SO101_CAMERA_DIR`.
+Set the robot's serial port with the environment variable `SO101_ROBOT_PORT`, and the folder of the camera adapter `so101_shared_camera.py` ([③ code](../../03_Imitation_learning_and_hardware_evaluation/01_Try_1/code/)) with `SO101_CAMERA_DIR`.

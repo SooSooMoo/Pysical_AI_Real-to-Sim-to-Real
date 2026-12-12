@@ -44,8 +44,8 @@
 　　and saved data from 20 successful trials<br>
 　　　　⇒　[Collected video data](02_Demonstration_data_collection/datasets/video/)
 
-③ [Imitation learning and hardware evaluation](03_Imitation_learning_and_hardware_evaluation/README_ENG.md)  <br>
+③ [Imitation learning and hardware evaluation](03_Imitation_learning_and_hardware_evaluation/01_Try_1/README_ENG.md)  <br>
 
 　　We provided the model with video of the current operating environment and evaluated its performance on the actual hardware. <br>
-　　　　⇒　[Video of successful evaluation](03_Imitation_learning_and_hardware_evaluation/video_evaluation/)
+　　　　⇒　[Video of successful evaluation](03_Imitation_learning_and_hardware_evaluation/01_Try_1/video_evaluation/)
 
