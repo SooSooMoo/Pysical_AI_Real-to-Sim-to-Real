@@ -81,7 +81,7 @@ Place the following files in `/workspace/step10`.
 | [scene_take02_rim_check.py](code/scene_take02_rim_check.py) | Builds the table, movable workpiece, and bowl |
 | [test_take02_rim_clearance_verified.py](code/test_take02_rim_clearance_verified.py) | Runs the grasp and placement trial and saves the video and CSV |
 | [scene_take02_visual_candidate.py](code/scene_take02_visual_candidate.py) | Scene loaded by `replay_take02_visual_aligned.py`. As candidates for matching the real camera image, the workpiece rotation is about 35° and the bowl is a darker red (neither is a measured value) |
-| [replay_take02_visual_aligned.py](code/replay_take02_visual_aligned.py) | Replays the same grasp and placement with the review camera aligned to the real camera view, and saves the video and CSV in `results/take02/camera_alignment/visual_aligned_replay_<run time>/`. The files in `results/task02/` are its output |
+| [replay_take02_visual_aligned.py](code/replay_take02_visual_aligned.py) | Replays the same grasp and placement with the review camera aligned to the real camera view, and saves the video and CSV in `results/take02/camera_alignment/visual_aligned_replay_<run time>/`. The two `_visual_aligned_replay` files in `results/task02/` are its output |
 | [make_take02_states_json.py](code/make_take02_states_json.py) | Generates `take02_states.json` from the source dataset |
 | `take02_states.json` | Measured joint positions for the demonstration, generated from the source dataset ZIP |
 
@@ -104,5 +104,6 @@ The command uses the system `ffmpeg` when available. Otherwise, it installs `ima
 
 Outputs are written to `/workspace/step10`.
 
-- [take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.mp4](results/task02/) shows the workspace and the full grasp-to-placement sequence for 4-1.
-- [take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.csv](results/task02/)  records the workpiece center in XYZ, clearance between its lowest corner and the rim, the maximum horizontal distance from a corner to the bowl center, the release flag, and target and measured joint angles. It provides the numerical evidence for 4-2.
+- [take02_rim_clearance_corrected_lift5_depth6.3.mp4](results/task02/take02_rim_clearance_corrected_lift5_depth6.3.mp4) shows the workspace and the full grasp-to-placement sequence for 4-1.
+- [take02_rim_clearance_corrected_lift5_depth6.3.csv](results/task02/take02_rim_clearance_corrected_lift5_depth6.3.csv) records the workpiece center in XYZ, clearance between its lowest corner and the rim, the maximum horizontal distance from a corner to the bowl center, the release flag, and target and measured joint angles. It provides the numerical evidence for 4-2.
+- [take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.mp4](results/task02/take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.mp4) and [take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.csv](results/task02/take02_rim_clearance_corrected_lift5_depth6.3_visual_aligned_replay.csv) were produced by `replay_take02_visual_aligned.py`, which replays the same motion with the review camera aligned to the real camera view. This candidate scene rotates the workpiece by about 35° and uses a darker red bowl, so its values differ from those in 4-2.
