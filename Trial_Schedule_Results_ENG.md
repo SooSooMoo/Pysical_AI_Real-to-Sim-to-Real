@@ -105,3 +105,21 @@
 　　　Match the lighting.<br>
 　　　(Issues ②–⑥)<br>
 　　　Try a 3D camera in the stage after that.<br>
+　Candidate 4: Physical AI that follows spoken or written instructions<br>
+　　　For example, it acts on instructions such as "Put the yellow box in the bowl" or "Move the red object to the right."<br>
+　　　Add language as an input so that one model can switch between several tasks<br>
+　　　(VLA: a model that handles images, language, and actions together).<br>
+　　　Bring the VLA tried in an earlier repository (isaac-lab-vla-cube-lift) to the real robot.<br>
+
+- **[Toward future tries]**
+
+　Idea 1: Physical AI that washes dishes<br>
+　　　New difficulties: water, wet and slippery objects, and scrubbing motions.<br>
+　Idea 2: Physical AI that tidies up a desk<br>
+　　　Recognize several objects scattered on a desk and put each in its place<br>
+　　　(pens in the pen holder, blocks in the box, and so on).<br>
+　　　New difficulties: telling several objects apart and sorting them.<br>
+　Idea 3: Physical AI that folds laundry<br>
+　　　Spread out a towel or shirt and fold it into a set shape.<br>
+　　　New difficulty: soft objects that change shape with every grasp.<br>
+　　　Cloth is hard to reproduce in simulation, which makes it a test of how far Real-to-Sim-to-Real can go.<br>
